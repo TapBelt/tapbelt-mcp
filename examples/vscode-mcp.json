@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "tapbelt": {
+      "type": "http",
+      "url": "https://tapbelt.com/mcp"
+    }
+  }
+}

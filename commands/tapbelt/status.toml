@@ -1,0 +1,8 @@
+description = "Check TapBelt workspace status, plan, write access, and connected social media accounts"
+prompt = """
+Check my TapBelt workspace status and connected social accounts.
+1. Call `whoami` to check the workspace, plan, `canWrite`, and connected account counts.
+2. Call `list_accounts` to list every connected Instagram, Facebook Page, and Threads account along with its health, webhook, and messaging access status.
+3. Summarize the status clearly and note if any account needs reconnection or if the user still needs to connect an account via `connect_instagram`, `connect_facebook`, or `connect_threads`.
+{{args}}
+"""

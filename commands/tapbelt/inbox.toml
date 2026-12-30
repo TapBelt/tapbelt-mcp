@@ -1,0 +1,9 @@
+description = "Triage unread social DMs (with 24-hour window status) and unanswered comments via TapBelt"
+prompt = """
+Triage my TapBelt DM inbox and pending comments.
+Optional filter or account: {{args}}
+
+1. Call `list_conversations` (focusing on unread or recent threads) and `list_engagement` (`status: "pending"`).
+2. Group urgent DMs by remaining 24-hour reply window (`windowExpiresAt`) and highlight unanswered comments or obvious spam.
+3. Propose specific DM replies, public comment replies, or spam-hide actions, and wait for my confirmation before calling `send_dm`, `reply_comment`, or `hide_comment`.
+"""

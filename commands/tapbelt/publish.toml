@@ -1,0 +1,11 @@
+description = "Draft, preview, and publish or schedule a post across your connected Instagram, Facebook Pages, and Threads accounts via TapBelt"
+prompt = """
+Help me draft and publish or schedule a social post via TapBelt.
+Topic / instructions: {{args}}
+
+Follow these steps:
+1. Call `list_accounts` and `list_media` to see available Instagram, Facebook Page, and Threads accounts plus existing media assets.
+2. Draft the post tailored to the target platform(s) (respecting Instagram's 2,200-char caption & media requirement, Threads' 500-char limit, and Facebook Page options). If local media is needed, offer `create_upload_url`.
+3. Present a clear preview (target accounts & platforms, format, caption/text, media/link, optional first comment, schedule time) and ask for my explicit confirmation before calling `create_post` or `publish_post`.
+4. After publishing, call `get_post` to confirm final published status and share live permalinks.
+"""

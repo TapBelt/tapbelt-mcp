@@ -1,0 +1,31 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "tapbelt",
+  "displayName": "TapBelt",
+  "version": "2.5.0",
+  "description": "Connect TapBelt's hosted 81-tool MCP server (Instagram Business/Creator, Facebook Pages & Threads via official Meta APIs) to publish, schedule, and delete social posts, upload or render MP4 videos, send DMs, broadcasts, sequences, and comment replies, hide or delete comments, manage automations, CRM contacts, team access, API keys, webhooks, and Stripe billing links, and generate captions or replies via xAI (Grok).",
+  "author": {
+    "name": "TapBelt",
+    "email": "contact@tapbelt.com",
+    "url": "https://tapbelt.com/"
+  },
+  "homepage": "https://tapbelt.com/",
+  "repository": "https://github.com/TapBelt/tapbelt-mcp",
+  "documentationUrl": "https://tapbelt.com/docs/mcp.md",
+  "supportUrl": "https://tapbelt.com/contact/",
+  "privacyPolicyUrl": "https://tapbelt.com/privacy-policy/",
+  "termsOfServiceUrl": "https://tapbelt.com/terms/",
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "instagram-mcp",
+    "social-media",
+    "mcp-server",
+    "publishing",
+    "video-rendering",
+    "comment-to-dm",
+    "threads",
+    "facebook",
+    "analytics",
+    "automation"
+  ]
+}

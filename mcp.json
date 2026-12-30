@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "tapbelt": {
+      "type": "streamable-http",
+      "url": "https://tapbelt.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://tapbelt.com/api/oauth/authorize",
+            "tokenUrl": "https://tapbelt.com/api/oauth/token",
+            "registrationUrl": "https://tapbelt.com/api/oauth/register",
+            "client": {
+              "mode": "dcr"
+            },
+            "authorizationServerBase": "https://tapbelt.com",
+            "resource": "https://tapbelt.com/mcp",
+            "defaultScopes": ["mcp:read", "mcp:write"]
+          }
+        }
+      }
+    }
+  }
+}

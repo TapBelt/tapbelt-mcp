@@ -1,0 +1,21 @@
+# Build artifacts & dependencies
+dist/
+node_modules/
+
+# Secrets, credentials & private ops files (never commit!)
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*credentials*
+*secret*
+*reviewer*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

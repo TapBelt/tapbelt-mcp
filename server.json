@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.tapbelt/mcp",
+  "title": "TapBelt",
+  "description": "Instagram, Facebook & Threads MCP server (81 tools) with OAuth 2.1, video render & Comment-to-DM.",
+  "version": "2.5.0",
+  "websiteUrl": "https://tapbelt.com/",
+  "repository": {
+    "url": "https://github.com/TapBelt/tapbelt-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tapbelt.com/mcp"
+    }
+  ]
+}

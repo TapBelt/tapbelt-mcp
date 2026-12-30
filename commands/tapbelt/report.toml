@@ -1,0 +1,9 @@
+description = "Generate a TapBelt social performance report with top posts and next-step recommendations"
+prompt = """
+Generate a concise social media performance report from TapBelt analytics.
+Timeframe or focus (default last 30 days): {{args}}
+
+1. Call `analytics_summary` and `analytics_posts` for the requested window (default 30 days).
+2. Summarize views, reach, likes, comments, saves, shares, engagement rate, follower trend, and top-performing posts.
+3. End with 3 concrete, actionable recommendations for what to publish or automate next.
+"""

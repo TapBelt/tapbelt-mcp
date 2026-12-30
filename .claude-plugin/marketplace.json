@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "tapbelt",
+  "description": "Official TapBelt 81-tool MCP plugin: publish, schedule, and delete social posts, upload or render MP4 videos, send DMs, broadcasts, sequences, and comment replies, hide or delete comments, manage automations, CRM contacts, team access, API keys, webhooks, and Stripe billing links, and generate captions or replies via xAI (Grok).",
+  "owner": {
+    "name": "TapBelt",
+    "email": "contact@tapbelt.com"
+  },
+  "plugins": [
+    {
+      "name": "tapbelt",
+      "version": "2.5.0",
+      "description": "Connect TapBelt's hosted 81-tool MCP server to publish, schedule, and delete social posts, upload or render MP4 videos, send DMs, broadcasts, sequences, and comment replies, hide or delete comments, manage automations, CRM contacts, team access, API keys, webhooks, and Stripe billing links, and generate captions or replies via xAI (Grok).",
+      "source": "./"
+    }
+  ]
+}

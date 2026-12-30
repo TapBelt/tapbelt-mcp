@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "tapbelt": {
+      "httpUrl": "https://tapbelt.com/mcp",
+      "authProviderType": "dynamic_discovery",
+      "oauth": {
+        "enabled": true,
+        "scopes": ["mcp:read", "mcp:write"]
+      }
+    }
+  }
+}

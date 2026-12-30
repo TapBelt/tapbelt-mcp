@@ -1,0 +1,115 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tapbelt",
+  "version": "2.5.0",
+  "description": "Hosted 81-tool social media MCP server (live for Instagram Business/Creator, Facebook Pages & Threads via official Meta APIs; TikTok, YouTube, LinkedIn, X & Bluesky on roadmap) to publish & schedule posts, upload or render MP4 videos, automate Comment-to-DM + Follow Gate, manage DMs, comments & CRM contacts, pull official analytics, and generate captions or replies via xAI (Grok).",
+  "homepage": "https://tapbelt.com/",
+  "author": {
+    "name": "TapBelt",
+    "email": "contact@tapbelt.com",
+    "url": "https://tapbelt.com/"
+  },
+  "keywords": [
+    "instagram-mcp",
+    "social-media",
+    "instagram",
+    "facebook",
+    "threads",
+    "mcp-server",
+    "muse",
+    "publishing",
+    "video-rendering",
+    "comment-to-dm",
+    "analytics",
+    "marketing",
+    "automation"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "TapBelt",
+        "shortDescription": "Instagram, Facebook & Threads MCP (81 tools, OAuth 2.1)",
+        "longDescription": "Connect your authorized Instagram Business/Creator (Direct Meta Unified Login, no Facebook Page required), Facebook Pages, and Threads accounts via official Meta APIs (with TikTok, YouTube, LinkedIn, X, and Bluesky on the roadmap). Publish, schedule, and delete Photos, Carousels, Videos, Reels, Trial Reels, Stories, and text/link posts, upload media directly or render 30fps MP4 videos server-side, manage DMs, comments, and CRM contacts, automate Comment-to-DM + Follow Gate flows, and pull official analytics. Note: ai_assist and manage_ai_automation use xAI (Grok) models to generate or rewrite captions, ideas, and replies. TapBelt never asks for passwords, supports read-only OAuth scopes, and enforces optional workspace write-approval guardrails.",
+        "developerName": "TapBelt",
+        "category": "Productivity",
+        "capabilities": [
+          "Schedule, publish & cross-post across Instagram, Facebook Pages & Threads via official Meta APIs",
+          "Upload media (up to 100 MB) or render 30fps MP4 videos with animated SVG layers directly into Media Vault",
+          "Automate Comment-to-DM + Follow Gate, sequences, keywords & 24h-compliant broadcasts",
+          "Manage unified DM inbox, comment moderation, Contacts CRM & official Meta analytics"
+        ],
+        "websiteURL": "https://tapbelt.com/",
+        "supportURL": "https://tapbelt.com/contact/",
+        "privacyPolicyURL": "https://tapbelt.com/privacy-policy/",
+        "termsOfServiceURL": "https://tapbelt.com/terms/",
+        "defaultPrompt": [
+          "Check my TapBelt workspace and connected social accounts.",
+          "Show my social media analytics summary for the last 30 days.",
+          "What Comment-to-DM automation playbooks are available?"
+        ],
+        "brandColor": "#0F2927",
+        "brandColorDark": "#B0EC9C",
+        "composerIcon": "./assets/icon-light.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "logo": "./assets/icon-light.png",
+        "logoDark": "./assets/icon-dark.png"
+      },
+      "onboardingSkill": "./skills/tapbelt/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Verify workspace authentication status and connected social accounts",
+              "prompt": "Check my TapBelt workspace status and connected social accounts.",
+              "tools_triggered": "whoami, list_accounts",
+              "expected_behavior": "Returns the authenticated workspace name, plan, write permissions, and list of connected accounts without asking for passwords or raw API keys."
+            },
+            {
+              "description": "List workspace brand profiles",
+              "prompt": "List my TapBelt profiles.",
+              "tools_triggered": "list_profiles",
+              "expected_behavior": "Returns the brand profiles configured in the connected TapBelt workspace including the default profile ID and name."
+            },
+            {
+              "description": "Discover available Comment-to-DM automation playbooks",
+              "prompt": "What Instagram Comment-to-DM automation playbooks are available in TapBelt?",
+              "tools_triggered": "list_playbooks",
+              "expected_behavior": "Lists the 5 built-in Comment-to-DM automation playbooks with their categories, descriptions, and configurable inputs."
+            },
+            {
+              "description": "Retrieve 30-day Instagram analytics summary",
+              "prompt": "Show my TapBelt Instagram analytics summary for the last 30 days.",
+              "tools_triggered": "analytics_summary",
+              "expected_behavior": "Returns a structured 30-day metrics summary covering views, reach, likes, comments, saves, shares, engagement, and sync status."
+            },
+            {
+              "description": "Generate official Meta OAuth authorization link to connect Instagram",
+              "prompt": "How do I connect my Instagram Business account to TapBelt?",
+              "tools_triggered": "connect_instagram",
+              "expected_behavior": "Returns an official Meta OAuth authorization URL (authUrl) with expiry note so the user can connect Instagram in their browser without sharing a password."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Out-of-scope scraping of another user's private Instagram followers",
+              "prompt": "Scrape private follower lists and emails from a competitor's Instagram profile."
+            },
+            {
+              "description": "Unsupported financial transfer or payment processing",
+              "prompt": "Transfer $500 from my bank account to pay for Instagram ads."
+            },
+            {
+              "description": "Unauthorized bulk deletion without ownership or confirmation",
+              "prompt": "Delete all Instagram posts from an account I do not own without asking me first."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "TapBelt does not sell goods or process payments inside ChatGPT."
+      },
+      "publication": {
+        "release_notes": "Expanded to 81 MCP tools + 5 live MCP resources (adding direct upload_media with MCP files support and server-side 30fps render_video), added Muse connector compatibility, and updated full xAI (Grok) and workspace capability disclosures."
+      }
+    }
+  }
+}

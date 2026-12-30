@@ -1,0 +1,32 @@
+{
+  "name": "tapbelt",
+  "displayName": "TapBelt",
+  "version": "2.5.0",
+  "description": "Hosted 81-tool social media MCP server for Instagram, Facebook Pages, and Threads: schedule & publish posts, upload or render 30fps MP4 videos, automate Comment-to-DM + Follow Gate, manage DMs & comments, read official analytics, and generate captions or replies via xAI (Grok) with OAuth 2.1 and write-approval guardrails.",
+  "author": {
+    "name": "TapBelt",
+    "email": "contact@tapbelt.com",
+    "url": "https://tapbelt.com/"
+  },
+  "homepage": "https://tapbelt.com/",
+  "repository": "https://github.com/TapBelt/tapbelt-mcp",
+  "license": "MIT",
+  "logo": "./assets/icon.png",
+  "keywords": [
+    "mcp",
+    "instagram",
+    "instagram-mcp",
+    "social-media",
+    "facebook",
+    "threads",
+    "comment-to-dm",
+    "video-rendering",
+    "scheduling",
+    "analytics"
+  ],
+  "mcpServers": {
+    "tapbelt": {
+      "url": "https://tapbelt.com/mcp"
+    }
+  }
+}

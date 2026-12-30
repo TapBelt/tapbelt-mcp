@@ -1,0 +1,19 @@
+{
+  "name": "tapbelt",
+  "version": "2.5.0",
+  "description": "Connect Gemini CLI to TapBelt's hosted 81-tool MCP server for Instagram, Facebook Pages & Threads publishing, direct media upload & 30fps MP4 video rendering, DM inbox & comment moderation, Comment-to-DM + Follow Gate automations, CRM contacts, and official analytics.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "tapbelt": {
+      "httpUrl": "https://tapbelt.com/mcp",
+      "authProviderType": "dynamic_discovery",
+      "oauth": {
+        "enabled": true,
+        "scopes": [
+          "mcp:read",
+          "mcp:write"
+        ]
+      }
+    }
+  }
+}

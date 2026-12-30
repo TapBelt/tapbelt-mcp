@@ -5,9 +5,26 @@
   "description": "Instagram, Facebook & Threads MCP server (81 tools) with OAuth 2.1, video render & Comment-to-DM.",
   "version": "2.5.0",
   "websiteUrl": "https://tapbelt.com/",
+  "icons": [
+    {
+      "src": "https://tapbelt.com/media/og/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://tapbelt.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/TapBelt/tapbelt-mcp",
-    "source": "github"
+    "source": "github",
+    "id": "1518574665"
   },
   "remotes": [
     {
